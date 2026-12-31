@@ -20,7 +20,7 @@
 
 ## 📂 文档导航 (Playbook Modules)
 
-* **[开源银企直联安全防护实战手册](./bedc-playbook.md) **
+* **[开源银企直联安全防护实战手册](./bedc-playbook.md)**
  
 * **[01. 财务内控与资金分池制度](./01-sop-policy-treasury-fund-segregation-sop.md)**
   * *立竿见影零代码方案*：半页纸《企业对公账户资金分级管理与日清制度（试行）》，今日即可下发执行。
