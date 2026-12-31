@@ -1,7 +1,7 @@
 # 🛡️ BEDCP: Bank-Enterprise Direct Connection Security Playbook
 ### 银企直联（BEDC）防盗实战指南与内控安全规范
 
-此方案由 辽宁唐势科技有限公司 设计并开源。
+本项目由 [辽宁唐势科技有限公司](https://www.tenus.cn/) 发起并开源维护，旨在为广大企业提供经过实战验证的银企直联安全防护与资金内控指南。 
 
 **BEDCP** ([*Bank-Enterprise Direct Connection Playbook*](./bedc-playbook.md)) 是一套面向企业财务、IT运维及安全架构师的 **[开源银企直联安全防护实战手册](./bedc-playbook.md)** 。
 
@@ -49,11 +49,19 @@
 * **完善主流ERP适配细节**：提供针对不同版本财务软件前置机的端口隔离、数据库审计及防篡改脚本示例。
 * **优化风控规则与内控制度模板**：补充集团多账户资金归集、跨境结算风控、或更细化的财务交接表单。
 
+**[Contributing book](./CONTRIBUTING.md)**
+
 ---
 ## 📜 开源协议说明 (License)
 
 本项目采用 **[CC BY-NC 4.0](https://creativecommons.org)** 协议开源：
 * **允许**：任何企业、组织及个人均可**免费在内部使用、修改及部署**本指南中的制度与架构方案（请保留原作者 辽宁唐势科技有限公司 与 BEDCP 项目署名）。
 * **禁止**：未经作者书面授权，任何机构或个人不得将本项目内容用于**直接商业售卖、付费培训教材或商业出版**。
+
+---
+
+## 🏆 发起方与核心贡献者 (Credits & Contributors)
+* **项目发起与维护**： [辽宁唐势科技有限公司](https://www.tenus.cn/) （提供核心架构设计、三阶段落地方案及内控制度模板）
+* **社区贡献者**：感谢所有提交 Issue 与 Pull Request 完善本指南的同行伙伴（列表由 GitHub 自动生成）。
 
 
