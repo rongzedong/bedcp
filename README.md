@@ -3,7 +3,7 @@
 
 此方案由 辽宁唐势科技有限公司 设计并开源。
 
-**BEDCP** ([*Bank-Enterprise Direct Connection Playbook*](./bedc-playbook.md)) 是一套面向企业财务、IT运维及安全架构师的[**开源银企直联安全防护实战手册**] (./bedc-playbook.md)。
+**BEDCP** ([*Bank-Enterprise Direct Connection Playbook*](./bedc-playbook.md)) 是一套面向企业财务、IT运维及安全架构师的 **[开源银企直联安全防护实战手册] (./bedc-playbook.md)** 。
 
 针对频发的利用 AI 自动化扫描与内网渗透篡改企业 ERP 付款指令的资金盗划事件，一份可靠的解决指南很重要。 本指南不依赖昂贵的硬件设备，也不强制推翻现有老旧银企协议，提供了一套**“立竿见影的资金物理隔离 + 前端零信任架构 + 账户往来度智能分级风控”**的完整落地方案。 上手简单，安全性高，可以立竿见影解决安全问题。 给后续进一步完善安全方案提供了有效的缓冲，可以有效避免企业遭受重大损失。
 
@@ -20,6 +20,8 @@
 
 ## 📂 文档导航 (Playbook Modules)
 
+* **[开源银企直联安全防护实战手册] (./bedc-playbook.md) **
+ 
 * **[01. 财务内控与资金分池制度](./01-sop-policy-treasury-fund-segregation-sop.md)**
   * *立竿见影零代码方案*：半页纸《企业对公账户资金分级管理与日清制度（试行）》，今日即可下发执行。
 * **[02. 银行侧风控参数配置模板](./02-bank-configuration-bank-risk-control-request.md)**
