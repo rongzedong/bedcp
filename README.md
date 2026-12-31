@@ -25,13 +25,13 @@
 
 ## 📂 文档导航 (Playbook Modules)
 
-* **[01. 财务内控与资金分池制度](./01-SOP-Policy-treasury-fund-segregation-sop.md)**
+* **[01. 财务内控与资金分池制度](./01-sop-policy-treasury-fund-segregation-sop.md)**
   * *立竿见影零代码方案*：半页纸《企业对公账户资金分级管理与日清制度（试行）》，今日即可下发执行。
-* **[02. 银行侧风控参数配置模板](./02-Bank-Configuration-bank-risk-control-request.md)**
+* **[02. 银行侧风控参数配置模板](./02-bank-configuration-bank-risk-control-request.md)**
   * *零开发外部借力*：可直接发给开户行对公客户经理的《风控时间锁、日限额及企业手机银行移动复核申请单》。
-* **[03. 服务器风控与开发需求规格书](./03-Architecture-Spec-server-risk-engine-spec.md)**
+* **[03. 服务器风控与开发需求规格书](./03-architecture-spec-server-risk-engine-spec.md)**
   * *大企业高吞吐架构*：交付 IT 或 ERP 实施商的《账户往来度三层分流、改号清零及 SHA-256 批次锁死开发规范》。
-* **[04. 上线前红蓝演练验收清单](./04-Checklists-uat-and-security-checklist.md)**
+* **[04. 上线前红蓝演练验收清单](./04-checklists-uat-and-security-checklist.md)**
   * *实战检验标准*：包含防篡改测试、改号清零测试、超时销毁测试与内网端口微隔离验收标准。
 
 ---
