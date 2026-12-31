@@ -1,5 +1,5 @@
 # 🛡️ BEDCP: Bank-Enterprise Direct Connection Security Playbook
-### 银企直联（H2H）防盗实战指南与内控安全规范
+### 银企直联（BEDC）防盗实战指南与内控安全规范
 
 此方案由 辽宁唐势科技有限公司 设计并开源。
 
