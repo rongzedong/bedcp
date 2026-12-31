@@ -1,5 +1,9 @@
 # 🤝 贡献者指南 (Contributing to BEDCP)
 
+本项目由 [辽宁唐势科技有限公司](https://www.tenus.cn/) 发起并开源维护，旨在为广大企业提供经过实战验证的银企直联安全防护与资金内控指南。 
+
+**BEDCP** ([*Bank-Enterprise Direct Connection Playbook*](./bedc-playbook.md)) 是一套面向企业财务、IT运维及安全架构师的 **[开源银企直联安全防护实战手册](./bedc-playbook.md)** 。
+
 感谢你对 **BEDCP (Bank-Enterprise Direct Connection Security Playbook)** 的关注与支持！
 
 企业资金安全是一场持续的攻防对抗，单靠一家企业的经验难以覆盖所有银行接口、ERP 版本与业务场景。我们热烈欢迎企业财务管理者、IT 运维工程师、网络安全从业者及 ERP 实施顾问共同参与完善本实战手册。
@@ -54,3 +58,10 @@
 向本项目提交的任何贡献（包括但不限于文档修改、配置模板与架构图示），均视为你同意将其按照本仓库的 **[CC BY-NC 4.0](https://creativecommons.org)** 协议进行开源共享。合并后的文档将保留你的 GitHub 账号在项目贡献者名单（Contributors）中的署名。
 
 再次感谢你为守护企业资金安全贡献力量！🛡️
+
+
+## 🏆 发起方与核心贡献者 (Credits & Contributors)
+* **项目发起与维护**： [辽宁唐势科技有限公司](https://www.tenus.cn/) （提供核心架构设计、三阶段落地方案及内控制度模板）
+* **社区贡献者**：感谢所有提交 Issue 与 Pull Request 完善本指南的同行伙伴（列表由 GitHub 自动生成）。
+
+
